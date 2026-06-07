@@ -2,7 +2,7 @@ GameZone
 
 Integrantes
 
-- Juan López
+- Juan López -
   osman ospino
 
 URL del repositorio
