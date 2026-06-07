@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.gamezone.gamezone.HelloController">
+
+    <Label text="🎮 GAMEZONE"/>
+
+    <TextField fx:id="txtTitle" promptText="Título"/>
+
+    <TextField fx:id="txtPlatform" promptText="Plataforma"/>
+
+    <TextField fx:id="txtPrice" promptText="Precio"/>
+
+    <TextField fx:id="txtStock" promptText="Stock"/>
+
+    <TextField fx:id="txtQuantity" promptText="Cantidad a vender"/>
+
+    <TextField fx:id="txtExtra"
+               promptText="GB (Digital) o true/false (Físico usado)"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Agregar"
+                onAction="#addGame"/>
+
+        <Button text="Mostrar Todos"
+                onAction="#showGames"/>
+
+        <Button text="Eliminar"
+                onAction="#deleteGame"/>
+
+        <Button text="Buscar Título"
+                onAction="#searchByTitle"/>
+    </HBox>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Buscar Plataforma"
+                onAction="#searchByPlatform"/>
+
+        <Button text="Vender"
+                onAction="#sellGame"/>
+
+        <Button text="Mostrar Ventas"
+                onAction="#showSales"/>
+    </HBox>
+
+    <TextArea fx:id="txtArea"
+              prefWidth="700"
+              prefHeight="300"/>
+
+</VBox>
